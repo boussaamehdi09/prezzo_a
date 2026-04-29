@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "prezzo_a": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
